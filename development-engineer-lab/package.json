@@ -1,0 +1,14 @@
+{
+  "name": "development-engineer-lab",
+  "version": "1.0.0",
+  "description": "Local authorization, guarded execution and audit prototype for Development Engineer",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "ISC",
+  "type": "commonjs"
+}
